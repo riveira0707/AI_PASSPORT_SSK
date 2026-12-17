@@ -18,6 +18,19 @@
       padding: 24px;
     }
 
+    .back-link {
+      display: inline-block;
+      color: #0077b6;
+      text-decoration: none;
+      font-size: 17px;
+      margin-bottom: 40px;
+      font-weight: 500;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
     .title-row {
       display: flex;
       align-items: baseline;
@@ -79,7 +92,7 @@
 
     .card-text {
       width: 100%;
-      margin-top: 20px;
+      margin-top: 0;
     }
 
     .term-name {
@@ -199,6 +212,8 @@
 </head>
 <body>
 
+  <a href="index.html" class="back-link">← 章選択に戻る</a>
+
   <div class="title-row">
     <h1>用語</h1>
     <span class="term-count" id="termCount"></span>
@@ -224,7 +239,8 @@
 
 
 
-     
+
+    
   { term: "A2A（Agent-to-Agent）", desc: "エージェント同士が連携するための通信の仕様。", note: "エージェント間の通信として覚える。MCP（エージェントとツールをつなぐ）との違いがポイント。" },
   { term: "Advanced RAG", desc: "RAGを高度化した手法の総称。", note: "リランキングやクエリの書き換えが含まれる。" },
   { term: "Agent Skills（エージェントスキル）", desc: "エージェントに与える能力や手順のまとまり。", note: "スキルを追加することで対応範囲が広がる。" },
@@ -624,6 +640,7 @@
   { term: "利用履歴", desc: "ツールの利用日時、利用者、操作などを記録した情報。", note: "トレーサビリティの基盤になる。 監査や問題発生時の確認に使われる。" },
   { term: "類似性", desc: "ある表現が既存の著作物の表現と似ているかという観点。", note: "著作権侵害の要件の一つ。 著作権侵害の判断では依拠性などとあわせて検討される。" },
   { term: "連鎖的なエラー", desc: "一つの誤りが後続の処理に引き継がれ、影響が広がること。", note: "エージェントの課題として覚える。途中の誤りが後続の判断に引き継がれる。 途中での確認や停止条件が対策になる。" }
+
 
 
 
